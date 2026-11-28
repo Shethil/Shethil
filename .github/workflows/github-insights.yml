@@ -16,13 +16,13 @@ concurrency:
 jobs:
   update-insights:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate GitHub statistics
+      - name: Generate profile statistics
         env:
           GH_USERNAME: Shethil
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
@@ -34,116 +34,66 @@ jobs:
           import urllib.request
           from datetime import datetime, timedelta, timezone
           from collections import defaultdict
-          from html import escape
           from pathlib import Path
+          from html import escape
 
-          username = os.environ["GH_USERNAME"]
-          token = os.environ["METRICS_TOKEN"]
+          USER = os.environ["GH_USERNAME"]
+          TOKEN = os.environ["METRICS_TOKEN"]
 
-          if not token:
+          if not TOKEN:
               raise RuntimeError("METRICS_TOKEN is missing.")
 
-          def graphql(query, variables):
+          HEADERS = {
+              "Authorization": f"Bearer {TOKEN}",
+              "Accept": "application/vnd.github+json",
+              "Content-Type": "application/json",
+              "User-Agent": "GitHub-Profile-Insights"
+          }
+
+          def api(url, data=None):
               request = urllib.request.Request(
+                  url,
+                  data=json.dumps(data).encode()
+                  if data is not None else None,
+                  headers=HEADERS
+              )
+
+              with urllib.request.urlopen(
+                  request, timeout=60
+              ) as response:
+                  return json.load(response)
+
+          def graphql(query, variables=None):
+              result = api(
                   "https://api.github.com/graphql",
-                  data=json.dumps({
+                  {
                       "query": query,
-                      "variables": variables
-                  }).encode(),
-                  headers={
-                      "Authorization": f"Bearer {token}",
-                      "Content-Type": "application/json",
-                      "User-Agent": "GitHub-Profile-Insights"
+                      "variables": variables or {}
                   }
               )
 
-              with urllib.request.urlopen(request, timeout=60) as response:
-                  result = json.load(response)
-
               if result.get("errors"):
                   raise RuntimeError(
-                      json.dumps(result["errors"], indent=2)
+                      json.dumps(result["errors"])
                   )
 
               return result["data"]
 
-          def rest(url):
-              request = urllib.request.Request(
-                  url,
-                  headers={
-                      "Authorization": f"Bearer {token}",
-                      "Accept": "application/vnd.github+json",
-                      "User-Agent": "GitHub-Profile-Insights"
-                  }
-              )
-
-              with urllib.request.urlopen(request, timeout=60) as response:
-                  return json.load(response)
-
-          # Verify that the token belongs to the intended user.
+          # Verify token ownership
 
           viewer = graphql(
-              "query { viewer { login } }", {}
+              "query { viewer { login } }"
           )["viewer"]["login"]
 
-          if viewer.lower() != username.lower():
-              raise RuntimeError(
-                  "METRICS_TOKEN belongs to a different GitHub user."
-              )
+          if viewer.lower() != USER.lower():
+              raise RuntimeError("Token user mismatch.")
 
-          # Fetch every accessible owned repository.
-          # Pagination prevents truncation at 100 repositories.
+          assets = Path("assets")
+          assets.mkdir(exist_ok=True)
 
-          repositories = []
-          page = 1
-
-          while True:
-              batch = rest(
-                  "https://api.github.com/user/repos"
-                  "?visibility=all"
-                  "&affiliation=owner"
-                  "&per_page=100"
-                  f"&page={page}"
-              )
-
-              repositories.extend(batch)
-
-              if len(batch) < 100:
-                  break
-
-              page += 1
-
-          total_repos = len(repositories)
-
-          public_repos = sum(
-              r.get("visibility") == "public"
-              for r in repositories
-          )
-
-          private_repos = sum(
-              r.get("visibility") == "private"
-              for r in repositories
-          )
-
-          total_stars = sum(
-              r.get("stargazers_count", 0)
-              for r in repositories
-          )
-
-          # Collect language byte counts from all non-fork repositories.
-
-          language_bytes = defaultdict(int)
-
-          for repo in repositories:
-              if repo.get("fork"):
-                  continue
-
-              languages = rest(repo["languages_url"])
-
-              for name, size in languages.items():
-                  language_bytes[name] += size
-
-          # Contribution activity for the trailing 365 days.
+          # ==========================================
+          # CONTRIBUTION ACTIVITY
+          # ==========================================
 
           now = datetime.now(timezone.utc)
 
@@ -158,183 +108,308 @@ jobs:
 
           query = """
           query(
-              $login: String!,
-              $from: DateTime!,
-              $to: DateTime!
+            $login: String!,
+            $from: DateTime!,
+            $to: DateTime!
           ) {
-              user(login: $login) {
-                  contributionsCollection(
-                      from: $from,
-                      to: $to
-                  ) {
-                      totalCommitContributions
-                      totalPullRequestContributions
-                      totalIssueContributions
-                      totalPullRequestReviewContributions
-                      contributionCalendar {
-                          totalContributions
-                          weeks {
-                              contributionDays {
-                                  date
-                                  contributionCount
-                              }
-                          }
-                      }
+            user(login: $login) {
+              contributionsCollection(
+                from: $from,
+                to: $to
+              ) {
+                totalCommitContributions
+                totalPullRequestContributions
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays {
+                      date
+                      contributionCount
+                    }
                   }
+                }
               }
+            }
           }
           """
 
-          data = graphql(
+          result = graphql(
               query,
               {
-                  "login": username,
+                  "login": USER,
                   "from": start.isoformat(),
                   "to": now.isoformat()
               }
           )
 
-          contributions = data["user"]["contributionsCollection"]
-          calendar = contributions["contributionCalendar"]
+          contributions = result["user"][
+              "contributionsCollection"
+          ]
 
-          total_contributions = calendar["totalContributions"]
+          calendar = contributions[
+              "contributionCalendar"
+          ]
 
-          total_commits = contributions[
+          total = calendar["totalContributions"]
+
+          commits = contributions[
               "totalCommitContributions"
           ]
 
-          total_prs = contributions[
+          prs = contributions[
               "totalPullRequestContributions"
           ]
 
-          total_issues = contributions[
-              "totalIssueContributions"
-          ]
-
-          total_reviews = contributions[
-              "totalPullRequestReviewContributions"
-          ]
-
-          # Calculate activity and streaks.
-
-          today = now.date()
+          # Daily contribution data
 
           daily = {}
 
           for week in calendar["weeks"]:
               for day in week["contributionDays"]:
-                  daily[day["date"]] = day["contributionCount"]
+                  daily[day["date"]] = day[
+                      "contributionCount"
+                  ]
 
           days = [
-              start.date() + timedelta(days=i)
+              daily.get(
+                  (
+                      start.date() + timedelta(days=i)
+                  ).isoformat(),
+                  0
+              )
               for i in range(365)
           ]
 
-          days = [
-              (day, daily.get(day.isoformat(), 0))
-              for day in days
-              if day <= today
-          ]
+          active_days = sum(v > 0 for v in days)
 
-          active_days = sum(
-              count > 0 for _, count in days
-          )
+          # Longest streak
 
-          longest_streak = 0
+          longest = 0
           streak = 0
 
-          for _, count in days:
+          for count in days:
               if count > 0:
                   streak += 1
-                  longest_streak = max(
-                      longest_streak, streak
-                  )
+                  longest = max(longest, streak)
               else:
                   streak = 0
 
-          current_streak = 0
+          # Current streak
 
-          streak_days = list(days)
+          current = 0
+          recent = list(days)
 
-          # A zero-contribution day today does not
-          # break yesterday's ongoing streak yet.
+          # Today may still be in progress
+          if recent and recent[-1] == 0:
+              recent.pop()
 
-          if (
-              streak_days
-              and streak_days[-1][0] == today
-              and streak_days[-1][1] == 0
-          ):
-              streak_days.pop()
-
-          for _, count in reversed(streak_days):
+          for count in reversed(recent):
               if count > 0:
-                  current_streak += 1
+                  current += 1
               else:
                   break
 
-          # Generate native HTML numerical statistics.
+          # ==========================================
+          # ANIMATED NUMBER COUNTERS
+          # ==========================================
 
-          def stat_cell(value, label):
-              return (
-                  '<td align="center" width="33%">'
-                  f'<h1>{value:,}</h1>'
-                  f'<b>{escape(label)}</b>'
-                  '</td>'
+          metrics = [
+              (
+                  total,
+                  "Contributions",
+                  "#38bdf8"
+              ),
+              (
+                  commits,
+                  "Commits",
+                  "#34d399"
+              ),
+              (
+                  prs,
+                  "Pull Requests",
+                  "#a78bfa"
+              ),
+              (
+                  active_days,
+                  "Active Days",
+                  "#60a5fa"
+              ),
+              (
+                  current,
+                  "Current Streak",
+                  "#fb923c"
+              ),
+              (
+                  longest,
+                  "Longest Streak",
+                  "#f472b6"
               )
+          ]
 
-          def stat_table(rows):
+          svg = [
+              '<svg xmlns="http://www.w3.org/2000/svg" '
+              'width="780" height="164" '
+              'viewBox="0 0 780 164">',
+
+              '<title>GitHub Contribution Statistics</title>',
+
+              '<style>'
+              'text {'
+              'font-family:Arial,Helvetica,sans-serif;'
+              '}'
+              '.stat-label {fill:#94a3b8;}'
+              '.stat-card {'
+              'fill:#161b22;'
+              'stroke:#30363d;'
+              '}'
+              '</style>'
+          ]
+
+          def animated_number(x, y, value, color):
+              steps = 32
+              duration = 1.8
+
+              # Final value remains visible if
+              # SVG animations are unavailable.
+
               output = [
-                  '<div align="center">',
-                  '<table width="100%">'
+                  f'<text x="{x}" y="{y}" '
+                  f'fill="{color}" font-size="34" '
+                  'font-weight="700" '
+                  'text-anchor="middle">'
+                  f'{value:,}'
+                  '<set attributeName="visibility" '
+                  'to="hidden" begin="0s" '
+                  f'dur="{duration}s"/>'
+                  '</text>'
               ]
 
-              for row in rows:
-                  output.append("<tr>")
+              # Temporary animated number frames
 
-                  for value, label in row:
-                      output.append(
-                          stat_cell(value, label)
-                      )
+              for i in range(steps):
+                  progress = i / steps
 
-                  output.append("</tr>")
+                  # Smooth easing
+                  eased = 1 - (1 - progress) ** 3
 
-              output.extend([
-                  "</table>",
-                  "</div>"
-              ])
+                  number = round(value * eased)
+
+                  begin = i * duration / steps
+                  length = duration / steps
+
+                  output.append(
+                      f'<text x="{x}" y="{y}" '
+                      f'fill="{color}" '
+                      'font-size="34" '
+                      'font-weight="700" '
+                      'text-anchor="middle" '
+                      'visibility="hidden">'
+                      f'{number:,}'
+                      '<set attributeName="visibility" '
+                      'to="visible" '
+                      f'begin="{begin:.6f}s" '
+                      f'dur="{length:.6f}s"/>'
+                      '</text>'
+                  )
 
               return "\n".join(output)
 
-          stats = stat_table([
-              [
-                  (total_repos, "Total Repositories"),
-                  (public_repos, "Public Repositories"),
-                  (private_repos, "Private Repositories")
-              ],
-              [
-                  (total_contributions, "Contributions"),
-                  (total_commits, "Commits"),
-                  (total_prs, "Pull Requests")
-              ],
-              [
-                  (total_stars, "Stars Earned"),
-                  (total_issues, "Issues"),
-                  (total_reviews, "Code Reviews")
-              ]
-          ])
+          # Compact 3-column, 2-row layout
 
-          stats += (
-              '\n<p align="center"><sub>'
-              'Repository totals are cumulative. '
-              'Contribution metrics cover the last 365 days.'
-              '<br/>'
-              f'Last updated: {now.strftime("%d %b %Y")}'
-              '</sub></p>'
+          for index, (value, label, color) in enumerate(
+              metrics
+          ):
+              col = index % 3
+              row = index // 3
+
+              x = col * 260 + 4
+              y = row * 82 + 3
+
+              svg.append(
+                  f'<rect x="{x}" y="{y}" '
+                  'width="252" height="76" '
+                  'rx="9" class="stat-card"/>'
+              )
+
+              # Small colored accent
+
+              svg.append(
+                  f'<rect x="{x + 105}" y="{y + 7}" '
+                  'width="42" height="2" rx="1" '
+                  f'fill="{color}" opacity="0.8"/>'
+              )
+
+              svg.append(
+                  animated_number(
+                      x + 126,
+                      y + 41,
+                      value,
+                      color
+                  )
+              )
+
+              svg.append(
+                  f'<text x="{x + 126}" '
+                  f'y="{y + 61}" '
+                  'class="stat-label" '
+                  'font-size="12" '
+                  'text-anchor="middle">'
+                  f'{escape(label)}</text>'
+              )
+
+          svg.append("</svg>")
+
+          assets.joinpath(
+              "contribution-stats.svg"
+          ).write_text(
+              "\n".join(svg),
+              encoding="utf-8"
           )
 
-          # Generate compact language analytics.
+          # ==========================================
+          # LANGUAGE DISTRIBUTION
+          # ==========================================
 
-          total_bytes = sum(language_bytes.values())
+          repositories = []
+          page = 1
+
+          # Fetch all accessible owned repositories
+
+          while True:
+              batch = api(
+                  "https://api.github.com/user/repos"
+                  "?visibility=all"
+                  "&affiliation=owner"
+                  "&per_page=100"
+                  f"&page={page}"
+              )
+
+              repositories.extend(batch)
+
+              if len(batch) < 100:
+                  break
+
+              page += 1
+
+          language_bytes = defaultdict(int)
+
+          # Include public and private repositories.
+          # Exclude forks to reduce duplicate code.
+
+          for repo in repositories:
+              if repo.get("fork"):
+                  continue
+
+              languages = api(
+                  repo["languages_url"]
+              )
+
+              for language, size in languages.items():
+                  language_bytes[language] += size
+
+          total_bytes = sum(
+              language_bytes.values()
+          )
 
           sorted_languages = sorted(
               language_bytes.items(),
@@ -342,149 +417,189 @@ jobs:
               reverse=True
           )
 
-          top_languages = sorted_languages[:6]
+          # Display top five languages + Other
+
+          top = sorted_languages[:5]
 
           remaining = sum(
-              size for _, size in sorted_languages[6:]
+              size
+              for _, size in sorted_languages[5:]
           )
 
           if remaining:
-              top_languages.append(("Other", remaining))
+              top.append(("Other", remaining))
 
-          language_lines = [
-              '<div align="center">',
-              '<table width="100%">',
-              '<tr>',
-              '<th>Language</th>',
-              '<th>Distribution</th>',
-              '<th>Usage</th>',
-              '</tr>'
+          colors = {
+              "JavaScript": "#f1e05a",
+              "TypeScript": "#60a5fa",
+              "Python": "#38bdf8",
+              "PHP": "#a78bfa",
+              "Java": "#fb923c",
+              "HTML": "#f97316",
+              "CSS": "#8b5cf6",
+              "C": "#94a3b8",
+              "C++": "#f34b7d",
+              "C#": "#34d399",
+              "Go": "#00add8",
+              "Rust": "#dea584",
+              "Ruby": "#f87171",
+              "Shell": "#89e051",
+              "Vue": "#41b883",
+              "Dart": "#00b4ab",
+              "Kotlin": "#a97bff",
+              "Swift": "#f05138",
+              "Blade": "#f7523f",
+              "Other": "#64748b"
+          }
+
+          # ==========================================
+          # COMPACT LANGUAGE SVG
+          # ==========================================
+
+          languages_svg = [
+              '<svg xmlns="http://www.w3.org/2000/svg" '
+              'width="780" height="88" '
+              'viewBox="0 0 780 88">',
+
+              '<title>Programming Language Distribution</title>',
+
+              '<style>'
+              'text {'
+              'font-family:Arial,Helvetica,sans-serif;'
+              '}'
+              '</style>',
+
+              '<defs>'
+              '<clipPath id="bar">'
+              '<rect x="8" y="8" '
+              'width="764" height="10" rx="5"/>'
+              '</clipPath>'
+              '</defs>',
+
+              '<rect x="8" y="8" width="764" '
+              'height="10" rx="5" fill="#30363d"/>',
+
+              '<g clip-path="url(#bar)">'
           ]
 
-          for name, size in top_languages:
+          position = 8
+
+          # Animated stacked progress bar
+
+          for language, size in top:
               percentage = (
                   size / total_bytes * 100
                   if total_bytes else 0
               )
 
-              filled = min(
-                  20, round(percentage / 5)
+              width = 764 * percentage / 100
+
+              color = colors.get(
+                  language, "#38bdf8"
               )
 
-              bar = (
-                  "█" * filled +
-                  "░" * (20 - filled)
+              languages_svg.append(
+                  f'<rect x="{position:.4f}" '
+                  f'y="8" width="{width:.4f}" '
+                  'height="10" '
+                  f'fill="{color}">'
+                  '<animate attributeName="width" '
+                  f'from="0" to="{width:.4f}" '
+                  'dur="1.5s" fill="freeze"/>'
+                  '</rect>'
               )
 
-              language_lines.extend([
-                  "<tr>",
-                  f"<td><b>{escape(name)}</b></td>",
-                  f"<td><code>{bar}</code></td>",
-                  f'<td align="right">{percentage:.1f}%</td>',
-                  "</tr>"
-              ])
+              position += width
 
-          if not top_languages:
-              language_lines.append(
-                  '<tr><td colspan="3">'
-                  'No language data available.'
-                  '</td></tr>'
+          languages_svg.append("</g>")
+
+          # Compact two-row language legend
+
+          for i, (language, size) in enumerate(top):
+
+              percentage = (
+                  size / total_bytes * 100
+                  if total_bytes else 0
               )
 
-          language_lines.extend([
-              "</table>",
-              "<sub>Based on code size across accessible "
-              "owned, non-fork repositories.</sub>",
-              "</div>"
-          ])
-
-          languages_html = "\n".join(language_lines)
-
-          # Generate contribution activity statistics.
-
-          activity = stat_table([
-              [
-                  (active_days, "Active Days"),
-                  (current_streak, "Current Streak"),
-                  (longest_streak, "Longest Streak")
-              ]
-          ])
-
-          activity += (
-              '\n<p align="center"><sub>'
-              'Activity and streaks measured over '
-              'the last 365 days.'
-              '</sub></p>'
-          )
-
-          # Replace marked sections while preserving markers.
-          # This allows daily updates without losing placeholders.
-
-          readme_path = Path("README.md")
-          readme = readme_path.read_text(encoding="utf-8")
-
-          def replace_section(content, marker, new_content):
-              start_marker = f"<!-- {marker}:START -->"
-              end_marker = f"<!-- {marker}:END -->"
-
-              if (
-                  content.count(start_marker) != 1
-                  or content.count(end_marker) != 1
-              ):
-                  raise RuntimeError(
-                      f"Missing or duplicate {marker} markers."
-                  )
-
-              start_index = content.index(
-                  start_marker
-              ) + len(start_marker)
-
-              end_index = content.index(end_marker)
-
-              if end_index < start_index:
-                  raise RuntimeError(
-                      f"Invalid marker order for {marker}."
-                  )
-
-              return (
-                  content[:start_index]
-                  + "\n\n"
-                  + new_content
-                  + "\n\n"
-                  + content[end_index:]
+              color = colors.get(
+                  language, "#38bdf8"
               )
 
-          readme = replace_section(
-              readme, "STATS", stats
+              col = i % 3
+              row = i // 3
+
+              x = 16 + col * 260
+              y = 43 + row * 29
+
+              # Color indicator
+
+              languages_svg.append(
+                  f'<circle cx="{x}" cy="{y - 4}" '
+                  f'r="4.5" fill="{color}"/>'
+              )
+
+              # Language name
+
+              languages_svg.append(
+                  f'<text x="{x + 12}" y="{y}" '
+                  'fill="#94a3b8" font-size="13">'
+                  f'{escape(language)}</text>'
+              )
+
+              # Percentage value
+
+              languages_svg.append(
+                  f'<text x="{x + 230}" y="{y}" '
+                  f'fill="{color}" '
+                  'font-size="18" '
+                  'font-weight="700" '
+                  'text-anchor="end">'
+                  f'{percentage:.1f}%'
+                  '</text>'
+              )
+
+          if not top:
+              languages_svg.append(
+                  '<text x="390" y="55" '
+                  'text-anchor="middle" '
+                  'fill="#94a3b8" '
+                  'font-size="14">'
+                  'No language data available'
+                  '</text>'
+              )
+
+          languages_svg.append("</svg>")
+
+          assets.joinpath(
+              "language-stats.svg"
+          ).write_text(
+              "\n".join(languages_svg),
+              encoding="utf-8"
           )
 
-          readme = replace_section(
-              readme, "LANGUAGES", languages_html
+          print(
+              "Contribution and language statistics "
+              "generated successfully."
           )
-
-          readme = replace_section(
-              readme, "ACTIVITY", activity
-          )
-
-          readme_path.write_text(
-              readme, encoding="utf-8"
-          )
-
-          print("GitHub profile statistics updated successfully.")
 
           PYTHON
 
-      - name: Commit updated README
+      - name: Commit generated statistics
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add README.md
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/contribution-stats.svg
+          git add assets/language-stats.svg
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update GitHub profile insights"
+            git commit -m "chore: update profile statistics"
             git pull --rebase
             git push
           fi
