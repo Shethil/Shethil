@@ -4,16 +4,18 @@
 <div align="center">
 
   <a href="#">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Shethil%20Ahammed&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Engineer%20%E2%80%A2%20Innovator%20%E2%80%A2%20Technology%20Leader&descSize=16&descAlignY=58" alt="Shethil Ahammed"/>
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=165&section=header&text=Shethil%20Ahammed&fontSize=42&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Engineer%20%E2%80%A2%20Innovator%20%E2%80%A2%20Technology%20Leader&descSize=15&descAlignY=60" alt="Shethil Ahammed"/>
   </a>
 
   <a href="#">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Software+Engineer;Full+Stack+Developer;COO+%40+Riverine+Infotech;Building+Intelligent+Digital+Solutions;Turning+Ideas+Into+Impact" alt="Professional Introduction"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=38&lines=Software+Engineer;Full+Stack+Developer;COO+%40+Riverine+Infotech;Building+Intelligent+Digital+Solutions;Turning+Ideas+Into+Impact" alt="Professional Introduction"/>
   </a>
 
   <p>
     Building technology that simplifies complexity and creates meaningful impact.
   </p>
+
+  <!-- Social Buttons -->
 
   <a href="https://riverineinfotech.com/">
     <img src="https://img.shields.io/badge/Riverine_Infotech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Riverine Infotech"/>
@@ -25,20 +27,24 @@
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
 
-  <br/><br/>
+  <!-- Profile Views -->
 
-  <a href="#">
-    <img src="https://komarev.com/ghpvc/?username=Shethil&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views"/>
-  </a>
+  <p>
+    <a href="#">
+      <img src="https://komarev.com/ghpvc/?username=Shethil&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
+    </a>
+  </p>
 
-  <br/><br/>
+  <!-- Quick Navigation -->
 
-  <a href="#about-me">About</a> &nbsp;·&nbsp;
-  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#professional-focus">Focus</a> &nbsp;·&nbsp;
-  <a href="#contribution-activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#language-distribution">Languages</a> &nbsp;·&nbsp;
-  <a href="#lets-connect">Connect</a>
+  <sub>
+    <a href="#about-me">About</a> &nbsp;·&nbsp;
+    <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+    <a href="#professional-focus">Focus</a> &nbsp;·&nbsp;
+    <a href="#contribution-activity">Activity</a> &nbsp;·&nbsp;
+    <a href="#language-distribution">Languages</a> &nbsp;·&nbsp;
+    <a href="#lets-connect">Connect</a>
+  </sub>
 
 </div>
 
@@ -121,11 +127,25 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 
 <div align="center">
 
+  <!-- Animated Numerical Statistics -->
+
   <a href="#">
     <img width="100%" src="./assets/contribution-stats.svg" alt="GitHub Contribution Statistics"/>
   </a>
 
-  <sub>Last 365 days · Public + Private Contributions · Updated Daily</sub>
+  <sub>Last 365 days · Public + authorized private contributions · Updated daily</sub>
+
+  <br/><br/>
+
+  <!-- Animated Contribution Snake -->
+
+  <a href="#">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg"/>
+      <img width="100%" src="./assets/github-snake.svg" alt="Animated GitHub Contribution Snake"/>
+    </picture>
+  </a>
 
 </div>
 
@@ -139,7 +159,7 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
     <img width="100%" src="./assets/language-stats.svg" alt="Programming Language Distribution"/>
   </a>
 
-  <sub>Public + Private Repositories · Based on Repository Code Size</sub>
+  <sub>Public + authorized private repositories · Based on repository code size</sub>
 
 </div>
 
@@ -150,43 +170,34 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 <div align="center">
 
   <a href="#">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Think+Big.+Start+Small.+Build+Better.;Innovation+Begins+With+Curiosity.;Keep+Learning.+Keep+Building.;Technology+With+Purpose." alt="Developer Mindset"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Think+Big.+Start+Small.+Build+Better.;Innovation+Begins+With+Curiosity.;Keep+Learning.+Keep+Building.;Technology+With+Purpose." alt="Developer Mindset"/>
   </a>
 
 </div>
 
-<!-- ==================== CONTACT ==================== -->
+<!-- ==================== LET'S CONNECT ==================== -->
 
 ## Let's Connect
 
 <div align="center">
 
-  <h3>Let's build something meaningful together.</h3>
+  <b>Let's build something meaningful together.</b>
 
-  <p>
-    Open to conversations about technology, innovation,<br/>
-    business opportunities, and impactful collaborations.
-  </p>
+  <p>Technology · Innovation · Business · Collaboration</p>
 
   <a href="https://riverineinfotech.com/">
-    <img src="https://img.shields.io/badge/Visit_Riverine_Infotech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Company Website"/>
+    <img src="https://img.shields.io/badge/Riverine_Infotech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Company Website"/>
   </a>
   <a href="https://www.linkedin.com/in/shethilahammed/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
-  <br/><br/>
-
-  <b>Thanks for stopping by!</b>
-
-  <br/>
-
-  <sub>Crafted with passion for technology and innovation.</sub>
-
-  <br/><br/>
+  <p>
+    <sub>Thanks for stopping by. Keep learning, keep building!</sub>
+  </p>
 
   <a href="#">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=110&section=footer" alt="Footer"/>
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=65&section=footer" alt="Footer"/>
   </a>
 
 </div>
