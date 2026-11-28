@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="164" viewBox="0 0 780 164">
+<title>GitHub Contribution Statistics</title>
+<style>text {font-family:Arial,Helvetica,sans-serif;}.stat-label {fill:#94a3b8;}.stat-card {fill:#161b22;stroke:#30363d;}</style>
+<rect x="4" y="3" width="252" height="76" rx="9" class="stat-card"/>
+<rect x="109" y="10" width="42" height="2" rx="1" fill="#38bdf8" opacity="0.8"/>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle">1,276<set attributeName="visibility" to="hidden" begin="0s" dur="1.8s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.000000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">116<set attributeName="visibility" to="visible" begin="0.056250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">225<set attributeName="visibility" to="visible" begin="0.112500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">326<set attributeName="visibility" to="visible" begin="0.168750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">421<set attributeName="visibility" to="visible" begin="0.225000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">510<set attributeName="visibility" to="visible" begin="0.281250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">592<set attributeName="visibility" to="visible" begin="0.337500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">668<set attributeName="visibility" to="visible" begin="0.393750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">738<set attributeName="visibility" to="visible" begin="0.450000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">802<set attributeName="visibility" to="visible" begin="0.506250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">861<set attributeName="visibility" to="visible" begin="0.562500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">915<set attributeName="visibility" to="visible" begin="0.618750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">964<set attributeName="visibility" to="visible" begin="0.675000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,009<set attributeName="visibility" to="visible" begin="0.731250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,049<set attributeName="visibility" to="visible" begin="0.787500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,085<set attributeName="visibility" to="visible" begin="0.843750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,116<set attributeName="visibility" to="visible" begin="0.900000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,145<set attributeName="visibility" to="visible" begin="0.956250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,169<set attributeName="visibility" to="visible" begin="1.012500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,190<set attributeName="visibility" to="visible" begin="1.068750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,209<set attributeName="visibility" to="visible" begin="1.125000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,224<set attributeName="visibility" to="visible" begin="1.181250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,237<set attributeName="visibility" to="visible" begin="1.237500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,248<set attributeName="visibility" to="visible" begin="1.293750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,256<set attributeName="visibility" to="visible" begin="1.350000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,263<set attributeName="visibility" to="visible" begin="1.406250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,268<set attributeName="visibility" to="visible" begin="1.462500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,271<set attributeName="visibility" to="visible" begin="1.518750s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,274<set attributeName="visibility" to="visible" begin="1.575000s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,275<set attributeName="visibility" to="visible" begin="1.631250s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,276<set attributeName="visibility" to="visible" begin="1.687500s" dur="0.056250s"/></text>
+<text x="130" y="44" fill="#38bdf8" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,276<set attributeName="visibility" to="visible" begin="1.743750s" dur="0.056250s"/></text>
+<text x="130" y="64" class="stat-label" font-size="12" text-anchor="middle">Contributions</text>
+<rect x="264" y="3" width="252" height="76" rx="9" class="stat-card"/>
+<rect x="369" y="10" width="42" height="2" rx="1" fill="#34d399" opacity="0.8"/>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle">1,106<set attributeName="visibility" to="hidden" begin="0s" dur="1.8s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.000000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">100<set attributeName="visibility" to="visible" begin="0.056250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">195<set attributeName="visibility" to="visible" begin="0.112500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">283<set attributeName="visibility" to="visible" begin="0.168750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">365<set attributeName="visibility" to="visible" begin="0.225000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">442<set attributeName="visibility" to="visible" begin="0.281250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">513<set attributeName="visibility" to="visible" begin="0.337500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">579<set attributeName="visibility" to="visible" begin="0.393750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">639<set attributeName="visibility" to="visible" begin="0.450000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">695<set attributeName="visibility" to="visible" begin="0.506250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">747<set attributeName="visibility" to="visible" begin="0.562500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">793<set attributeName="visibility" to="visible" begin="0.618750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">836<set attributeName="visibility" to="visible" begin="0.675000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">874<set attributeName="visibility" to="visible" begin="0.731250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">909<set attributeName="visibility" to="visible" begin="0.787500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">940<set attributeName="visibility" to="visible" begin="0.843750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">968<set attributeName="visibility" to="visible" begin="0.900000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">992<set attributeName="visibility" to="visible" begin="0.956250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,013<set attributeName="visibility" to="visible" begin="1.012500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,032<set attributeName="visibility" to="visible" begin="1.068750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,048<set attributeName="visibility" to="visible" begin="1.125000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,061<set attributeName="visibility" to="visible" begin="1.181250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,072<set attributeName="visibility" to="visible" begin="1.237500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,081<set attributeName="visibility" to="visible" begin="1.293750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,089<set attributeName="visibility" to="visible" begin="1.350000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,094<set attributeName="visibility" to="visible" begin="1.406250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,099<set attributeName="visibility" to="visible" begin="1.462500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,102<set attributeName="visibility" to="visible" begin="1.518750s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,104<set attributeName="visibility" to="visible" begin="1.575000s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,105<set attributeName="visibility" to="visible" begin="1.631250s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,106<set attributeName="visibility" to="visible" begin="1.687500s" dur="0.056250s"/></text>
+<text x="390" y="44" fill="#34d399" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">1,106<set attributeName="visibility" to="visible" begin="1.743750s" dur="0.056250s"/></text>
+<text x="390" y="64" class="stat-label" font-size="12" text-anchor="middle">Commits</text>
+<rect x="524" y="3" width="252" height="76" rx="9" class="stat-card"/>
+<rect x="629" y="10" width="42" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle">154<set attributeName="visibility" to="hidden" begin="0s" dur="1.8s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.000000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">14<set attributeName="visibility" to="visible" begin="0.056250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">27<set attributeName="visibility" to="visible" begin="0.112500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">39<set attributeName="visibility" to="visible" begin="0.168750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">51<set attributeName="visibility" to="visible" begin="0.225000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">61<set attributeName="visibility" to="visible" begin="0.281250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">71<set attributeName="visibility" to="visible" begin="0.337500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">81<set attributeName="visibility" to="visible" begin="0.393750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">89<set attributeName="visibility" to="visible" begin="0.450000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">97<set attributeName="visibility" to="visible" begin="0.506250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">104<set attributeName="visibility" to="visible" begin="0.562500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">110<set attributeName="visibility" to="visible" begin="0.618750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">116<set attributeName="visibility" to="visible" begin="0.675000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">122<set attributeName="visibility" to="visible" begin="0.731250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">127<set attributeName="visibility" to="visible" begin="0.787500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">131<set attributeName="visibility" to="visible" begin="0.843750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">135<set attributeName="visibility" to="visible" begin="0.900000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">138<set attributeName="visibility" to="visible" begin="0.956250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">141<set attributeName="visibility" to="visible" begin="1.012500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">144<set attributeName="visibility" to="visible" begin="1.068750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">146<set attributeName="visibility" to="visible" begin="1.125000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">148<set attributeName="visibility" to="visible" begin="1.181250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">149<set attributeName="visibility" to="visible" begin="1.237500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">151<set attributeName="visibility" to="visible" begin="1.293750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">152<set attributeName="visibility" to="visible" begin="1.350000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">152<set attributeName="visibility" to="visible" begin="1.406250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">153<set attributeName="visibility" to="visible" begin="1.462500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">153<set attributeName="visibility" to="visible" begin="1.518750s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">154<set attributeName="visibility" to="visible" begin="1.575000s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">154<set attributeName="visibility" to="visible" begin="1.631250s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">154<set attributeName="visibility" to="visible" begin="1.687500s" dur="0.056250s"/></text>
+<text x="650" y="44" fill="#a78bfa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">154<set attributeName="visibility" to="visible" begin="1.743750s" dur="0.056250s"/></text>
+<text x="650" y="64" class="stat-label" font-size="12" text-anchor="middle">Pull Requests</text>
+<rect x="4" y="85" width="252" height="76" rx="9" class="stat-card"/>
+<rect x="109" y="92" width="42" height="2" rx="1" fill="#60a5fa" opacity="0.8"/>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle">171<set attributeName="visibility" to="hidden" begin="0s" dur="1.8s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.000000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">16<set attributeName="visibility" to="visible" begin="0.056250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">30<set attributeName="visibility" to="visible" begin="0.112500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">44<set attributeName="visibility" to="visible" begin="0.168750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">56<set attributeName="visibility" to="visible" begin="0.225000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">68<set attributeName="visibility" to="visible" begin="0.281250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">79<set attributeName="visibility" to="visible" begin="0.337500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">89<set attributeName="visibility" to="visible" begin="0.393750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">99<set attributeName="visibility" to="visible" begin="0.450000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">108<set attributeName="visibility" to="visible" begin="0.506250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">115<set attributeName="visibility" to="visible" begin="0.562500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">123<set attributeName="visibility" to="visible" begin="0.618750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">129<set attributeName="visibility" to="visible" begin="0.675000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">135<set attributeName="visibility" to="visible" begin="0.731250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">141<set attributeName="visibility" to="visible" begin="0.787500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">145<set attributeName="visibility" to="visible" begin="0.843750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">150<set attributeName="visibility" to="visible" begin="0.900000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">153<set attributeName="visibility" to="visible" begin="0.956250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">157<set attributeName="visibility" to="visible" begin="1.012500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">160<set attributeName="visibility" to="visible" begin="1.068750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">162<set attributeName="visibility" to="visible" begin="1.125000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">164<set attributeName="visibility" to="visible" begin="1.181250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">166<set attributeName="visibility" to="visible" begin="1.237500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">167<set attributeName="visibility" to="visible" begin="1.293750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">168<set attributeName="visibility" to="visible" begin="1.350000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">169<set attributeName="visibility" to="visible" begin="1.406250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">170<set attributeName="visibility" to="visible" begin="1.462500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">170<set attributeName="visibility" to="visible" begin="1.518750s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">171<set attributeName="visibility" to="visible" begin="1.575000s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">171<set attributeName="visibility" to="visible" begin="1.631250s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">171<set attributeName="visibility" to="visible" begin="1.687500s" dur="0.056250s"/></text>
+<text x="130" y="126" fill="#60a5fa" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">171<set attributeName="visibility" to="visible" begin="1.743750s" dur="0.056250s"/></text>
+<text x="130" y="146" class="stat-label" font-size="12" text-anchor="middle">Active Days</text>
+<rect x="264" y="85" width="252" height="76" rx="9" class="stat-card"/>
+<rect x="369" y="92" width="42" height="2" rx="1" fill="#fb923c" opacity="0.8"/>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle">22<set attributeName="visibility" to="hidden" begin="0s" dur="1.8s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.000000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">2<set attributeName="visibility" to="visible" begin="0.056250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">4<set attributeName="visibility" to="visible" begin="0.112500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">6<set attributeName="visibility" to="visible" begin="0.168750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">7<set attributeName="visibility" to="visible" begin="0.225000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">9<set attributeName="visibility" to="visible" begin="0.281250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">10<set attributeName="visibility" to="visible" begin="0.337500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">12<set attributeName="visibility" to="visible" begin="0.393750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">13<set attributeName="visibility" to="visible" begin="0.450000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">14<set attributeName="visibility" to="visible" begin="0.506250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">15<set attributeName="visibility" to="visible" begin="0.562500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">16<set attributeName="visibility" to="visible" begin="0.618750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">17<set attributeName="visibility" to="visible" begin="0.675000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">17<set attributeName="visibility" to="visible" begin="0.731250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">18<set attributeName="visibility" to="visible" begin="0.787500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">19<set attributeName="visibility" to="visible" begin="0.843750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">19<set attributeName="visibility" to="visible" begin="0.900000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">20<set attributeName="visibility" to="visible" begin="0.956250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">20<set attributeName="visibility" to="visible" begin="1.012500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">21<set attributeName="visibility" to="visible" begin="1.068750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">21<set attributeName="visibility" to="visible" begin="1.125000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">21<set attributeName="visibility" to="visible" begin="1.181250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">21<set attributeName="visibility" to="visible" begin="1.237500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.293750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.350000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.406250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.462500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.518750s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.575000s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.631250s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.687500s" dur="0.056250s"/></text>
+<text x="390" y="126" fill="#fb923c" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="1.743750s" dur="0.056250s"/></text>
+<text x="390" y="146" class="stat-label" font-size="12" text-anchor="middle">Current Streak</text>
+<rect x="524" y="85" width="252" height="76" rx="9" class="stat-card"/>
+<rect x="629" y="92" width="42" height="2" rx="1" fill="#f472b6" opacity="0.8"/>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle">26<set attributeName="visibility" to="hidden" begin="0s" dur="1.8s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.000000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">2<set attributeName="visibility" to="visible" begin="0.056250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">5<set attributeName="visibility" to="visible" begin="0.112500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">7<set attributeName="visibility" to="visible" begin="0.168750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">9<set attributeName="visibility" to="visible" begin="0.225000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">10<set attributeName="visibility" to="visible" begin="0.281250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">12<set attributeName="visibility" to="visible" begin="0.337500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">14<set attributeName="visibility" to="visible" begin="0.393750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">15<set attributeName="visibility" to="visible" begin="0.450000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">16<set attributeName="visibility" to="visible" begin="0.506250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">18<set attributeName="visibility" to="visible" begin="0.562500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">19<set attributeName="visibility" to="visible" begin="0.618750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">20<set attributeName="visibility" to="visible" begin="0.675000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">21<set attributeName="visibility" to="visible" begin="0.731250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">21<set attributeName="visibility" to="visible" begin="0.787500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">22<set attributeName="visibility" to="visible" begin="0.843750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">23<set attributeName="visibility" to="visible" begin="0.900000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">23<set attributeName="visibility" to="visible" begin="0.956250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">24<set attributeName="visibility" to="visible" begin="1.012500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">24<set attributeName="visibility" to="visible" begin="1.068750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">25<set attributeName="visibility" to="visible" begin="1.125000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">25<set attributeName="visibility" to="visible" begin="1.181250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">25<set attributeName="visibility" to="visible" begin="1.237500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">25<set attributeName="visibility" to="visible" begin="1.293750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.350000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.406250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.462500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.518750s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.575000s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.631250s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.687500s" dur="0.056250s"/></text>
+<text x="650" y="126" fill="#f472b6" font-size="34" font-weight="700" text-anchor="middle" visibility="hidden">26<set attributeName="visibility" to="visible" begin="1.743750s" dur="0.056250s"/></text>
+<text x="650" y="146" class="stat-label" font-size="12" text-anchor="middle">Longest Streak</text>
+</svg>
