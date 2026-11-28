@@ -1,17 +1,20 @@
 
-<!-- Animated Header -->
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Shethil%20Ahammed&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Engineer%20%E2%80%A2%20Innovator%20%E2%80%A2%20Technology%20Leader&descSize=16&descAlignY=58" alt="Header"/>
+  <a href="#">
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Shethil%20Ahammed&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Engineer%20%E2%80%A2%20Innovator%20%E2%80%A2%20Technology%20Leader&descSize=16&descAlignY=58" alt="Shethil Ahammed"/>
+  </a>
 
-  <!-- Animated Introduction -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Software+Engineer;Full+Stack+Developer;COO+%40+Riverine+Infotech;Building+Intelligent+Digital+Solutions;Turning+Ideas+Into+Impact" alt="Typing Animation"/>
+  <a href="#">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Software+Engineer;Full+Stack+Developer;COO+%40+Riverine+Infotech;Building+Intelligent+Digital+Solutions;Turning+Ideas+Into+Impact" alt="Professional Introduction"/>
+  </a>
 
   <p>
     Building technology that simplifies complexity and creates meaningful impact.
   </p>
 
-  <!-- Social Links -->
   <a href="https://riverineinfotech.com/">
     <img src="https://img.shields.io/badge/Riverine_Infotech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Riverine Infotech"/>
   </a>
@@ -24,63 +27,66 @@
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=Shethil&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views"/>
+  <a href="#">
+    <img src="https://komarev.com/ghpvc/?username=Shethil&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views"/>
+  </a>
 
   <br/><br/>
 
-  <a href="#-about-me">About</a> &nbsp;·&nbsp;
-  <a href="#-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#-github-analytics">Analytics</a> &nbsp;·&nbsp;
-  <a href="#-contribution-activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#-lets-connect">Connect</a>
+  <a href="#about-me">About</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#github-insights">GitHub Insights</a> &nbsp;·&nbsp;
+  <a href="#professional-focus">Professional Focus</a> &nbsp;·&nbsp;
+  <a href="#lets-connect">Connect</a>
 
 </div>
 
 <br/>
 
-<!-- About Section -->
+<!-- ==================== ABOUT ME ==================== -->
 
-## 👨‍💻 About Me
+## About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
+<a href="#">
+  <img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
+</a>
 
-I'm a **Software Engineer, Full Stack Developer, and technology enthusiast** from Bangladesh.
+Hello! I'm a **Software Engineer, Full Stack Developer, and Technology Leader** from Bangladesh.
 
-Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infotech](https://riverineinfotech.com/)**, combining technology, innovation, and business strategy to deliver impactful digital solutions.
+Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infotech](https://riverineinfotech.com/)**, combining technology, business strategy, and operational leadership to create impactful digital solutions.
 
-- 🏢 Technology leadership & business operations
-- 💻 Full stack software development
-- ⚙️ Enterprise systems & process automation
-- 🤖 AI integration & intelligent applications
-- 🚀 Scalable architecture & digital innovation
-- 🌱 Continuous learning & technical exploration
+- 🚀 Building scalable and user-friendly software
+- 🏢 Leading technology and business operations
+- ⚙️ Developing enterprise systems and automation
+- 🤖 Exploring AI-powered digital solutions
+- 🧠 Passionate about innovation and problem-solving
+- 🌱 Continuously learning and building better things
 
 <br clear="right"/>
 
-> **My philosophy:** Great technology isn't just about writing code — it's about solving meaningful problems and creating lasting value.
+> Great technology isn't just about writing code — it's about solving meaningful problems and creating lasting value.
 
 <br/>
 
-<!-- Technology Stack -->
+<!-- ==================== TECH STACK ==================== -->
 
-## ⚡ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=js,python,php,java,c,cpp,cs,html,css,bootstrap&theme=dark&perline=10" alt="Languages and Frontend"/>
+  <a href="#">
+    <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,c,cpp,cs,html,css,bootstrap,nodejs,nestjs&theme=dark&perline=13" alt="Programming Languages and Frameworks"/>
+  </a>
 
   <br/>
 
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,fastapi,mysql,postgres,docker,linux,git,github&theme=dark&perline=10" alt="Backend and Infrastructure"/>
-
-  <br/>
-
-  <img src="https://skillicons.dev/icons?i=vscode,figma,postman,wordpress,matlab&theme=dark&perline=10" alt="Development Tools"/>
-  <img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle"/>
+  <a href="#">
+    <img src="https://skillicons.dev/icons?i=laravel,fastapi,mysql,postgres,docker,linux,git,github,postman,figma,wordpress,vscode,matlab&theme=dark&perline=13" alt="Databases and Development Tools"/>
+  </a>
 
   <br/><br/>
 
-  <sub>Languages &nbsp;·&nbsp; Frameworks &nbsp;·&nbsp; Databases &nbsp;·&nbsp; Infrastructure &nbsp;·&nbsp; Tools</sub>
+  <sub>Languages · Frameworks · Databases · Infrastructure · Development Tools</sub>
 
 </div>
 
@@ -91,95 +97,185 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 
   <br/>
 
-  | Category | Technologies |
-  | :--- | :--- |
-  | Programming | JavaScript, Python, PHP, Java, C, C++, C# |
-  | Frontend | HTML5, CSS3, Bootstrap |
-  | Backend | Node.js, NestJS, Laravel, FastAPI |
-  | Databases | PostgreSQL, MySQL, Oracle |
-  | Infrastructure | Docker, Linux |
-  | Version Control | Git, GitHub |
-  | Development Tools | VS Code, Postman, Figma, MATLAB |
-  | CMS | WordPress |
+| Category | Technologies |
+| :--- | :--- |
+| Programming | JavaScript, TypeScript, Python, PHP, Java, C, C++, C# |
+| Frontend | HTML5, CSS3, Bootstrap |
+| Backend | Node.js, NestJS, Laravel, FastAPI |
+| Databases | PostgreSQL, MySQL, Oracle |
+| Infrastructure | Docker, Linux |
+| Version Control | Git, GitHub |
+| Development Tools | VS Code, Postman, Figma, MATLAB |
+| CMS | WordPress |
 
 </details>
 
 <br/>
 
-<!-- Professional Focus -->
+<!-- ==================== PROFESSIONAL FOCUS ==================== -->
 
-## 🎯 What I Do
+## Professional Focus
 
 <div align="center">
 
-| Software Engineering | Technology Leadership |
-| :---: | :---: |
-| Full Stack Development | Business Operations |
-| Enterprise Applications | Digital Transformation |
-| API & Database Engineering | Technology Strategy |
-| AI-Powered Solutions | Product Innovation |
-| System Architecture | Process Optimization |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>💻 Software Engineering</h3>
+      Full Stack Development<br/>
+      Enterprise Applications<br/>
+      API & Database Engineering<br/>
+      Scalable System Architecture<br/>
+      AI-Powered Solutions
+    </td>
+    <td width="50%" align="center">
+      <h3>🚀 Technology Leadership</h3>
+      Business Operations<br/>
+      Technology Strategy<br/>
+      Digital Transformation<br/>
+      Product Innovation<br/>
+      Process Optimization
+    </td>
+  </tr>
+</table>
 
 </div>
 
 <br/>
 
-<!-- GitHub Analytics -->
+<!-- ==================== GITHUB INSIGHTS ==================== -->
 
-## 📊 GitHub Analytics
+## GitHub Insights
+
+<p align="center">
+  <sub>A snapshot of my development journey across public and authorized private repositories.</sub>
+</p>
+
+<!-- STATS:START -->
 
 <div align="center">
 
-  <img width="100%" src="./assets/github-metrics.svg" alt="GitHub Public and Private Repository Analytics"/>
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <h1>—</h1>
+      <b>Total Repositories</b>
+    </td>
+    <td align="center" width="33%">
+      <h1>—</h1>
+      <b>Public Repositories</b>
+    </td>
+    <td align="center" width="33%">
+      <h1>—</h1>
+      <b>Private Repositories</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h1>—</h1>
+      <b>Contributions</b>
+    </td>
+    <td align="center">
+      <h1>—</h1>
+      <b>Commits</b>
+    </td>
+    <td align="center">
+      <h1>—</h1>
+      <b>Pull Requests</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h1>—</h1>
+      <b>Stars Earned</b>
+    </td>
+    <td align="center">
+      <h1>—</h1>
+      <b>Issues</b>
+    </td>
+    <td align="center">
+      <h1>—</h1>
+      <b>Code Reviews</b>
+    </td>
+  </tr>
+</table>
 
-  <br/>
-
-  <sub>Public + authorized private repositories · Automatically updated daily</sub>
+<sub>Statistics will appear after the first successful workflow run.</sub>
 
 </div>
 
+<!-- STATS:END -->
+
 <br/>
 
-<!-- Contribution Calendar -->
+<!-- ==================== LANGUAGE ANALYTICS ==================== -->
 
-## 🔥 Contribution Activity
+### Language Distribution
+
+<!-- LANGUAGES:START -->
 
 <div align="center">
 
-  <img width="100%" src="./assets/github-calendar.svg" alt="GitHub Contribution Calendar"/>
+Language statistics will appear after the first successful workflow run.
 
-  <br/><br/>
+</div>
 
-  <!-- Animated Contribution Snake -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg"/>
-    <img width="100%" src="./assets/github-snake.svg" alt="Animated GitHub Contribution Snake"/>
-  </picture>
+<!-- LANGUAGES:END -->
 
-  <br/>
+<br/>
 
+<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
+
+## Contribution Activity
+
+<!-- ACTIVITY:START -->
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h1>—</h1>
+      <b>Active Days</b>
+    </td>
+    <td align="center" width="33%">
+      <h1>—</h1>
+      <b>Current Streak</b>
+    </td>
+    <td align="center" width="33%">
+      <h1>—</h1>
+      <b>Longest Streak</b>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<!-- ACTIVITY:END -->
+
+<p align="center">
   <sub>Every contribution is a step towards something bigger.</sub>
-
-</div>
+</p>
 
 <br/>
 
-<!-- Dynamic Quote -->
+<!-- ==================== DEVELOPER MINDSET ==================== -->
 
-## 💭 Developer Mindset
+## Developer Mindset
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Think+Big.+Start+Small.+Build+Better.;Innovation+Begins+With+Curiosity.;Keep+Learning.+Keep+Building.;Technology+With+Purpose." alt="Developer Mindset Animation"/>
+  <a href="#">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Think+Big.+Start+Small.+Build+Better.;Innovation+Begins+With+Curiosity.;Keep+Learning.+Keep+Building.;Technology+With+Purpose." alt="Developer Mindset"/>
+  </a>
 
 </div>
 
 <br/>
 
-<!-- Contact Section -->
+<!-- ==================== CONTACT ==================== -->
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <div align="center">
 
@@ -205,6 +301,10 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 
   <sub>Crafted with passion for technology and innovation.</sub>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=110&section=footer" alt="Footer"/>
+  <br/><br/>
+
+  <a href="#">
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=110&section=footer" alt="Footer"/>
+  </a>
 
 </div>
