@@ -35,20 +35,19 @@
 
   <a href="#about-me">About</a> &nbsp;·&nbsp;
   <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#github-insights">GitHub Insights</a> &nbsp;·&nbsp;
-  <a href="#professional-focus">Professional Focus</a> &nbsp;·&nbsp;
+  <a href="#professional-focus">Focus</a> &nbsp;·&nbsp;
+  <a href="#contribution-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#language-distribution">Languages</a> &nbsp;·&nbsp;
   <a href="#lets-connect">Connect</a>
 
 </div>
-
-<br/>
 
 <!-- ==================== ABOUT ME ==================== -->
 
 ## About Me
 
 <a href="#">
-  <img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
+  <img align="right" width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
 </a>
 
 Hello! I'm a **Software Engineer, Full Stack Developer, and Technology Leader** from Bangladesh.
@@ -59,14 +58,12 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 - 🏢 Leading technology and business operations
 - ⚙️ Developing enterprise systems and automation
 - 🤖 Exploring AI-powered digital solutions
-- 🧠 Passionate about innovation and problem-solving
+- 💡 Passionate about innovation and problem-solving
 - 🌱 Continuously learning and building better things
 
 <br clear="right"/>
 
 > Great technology isn't just about writing code — it's about solving meaningful problems and creating lasting value.
-
-<br/>
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -84,18 +81,14 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
     <img src="https://skillicons.dev/icons?i=laravel,fastapi,mysql,postgres,docker,linux,git,github,postman,figma,wordpress,vscode,matlab&theme=dark&perline=13" alt="Databases and Development Tools"/>
   </a>
 
-  <br/><br/>
+  <br/>
 
   <sub>Languages · Frameworks · Databases · Infrastructure · Development Tools</sub>
 
 </div>
 
-<br/>
-
 <details>
   <summary><b>Explore my technical expertise</b></summary>
-
-  <br/>
 
 | Category | Technologies |
 | :--- | :--- |
@@ -110,154 +103,45 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 
 </details>
 
-<br/>
-
 <!-- ==================== PROFESSIONAL FOCUS ==================== -->
 
 ## Professional Focus
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>💻 Software Engineering</h3>
-      Full Stack Development<br/>
-      Enterprise Applications<br/>
-      API & Database Engineering<br/>
-      Scalable System Architecture<br/>
-      AI-Powered Solutions
-    </td>
-    <td width="50%" align="center">
-      <h3>🚀 Technology Leadership</h3>
-      Business Operations<br/>
-      Technology Strategy<br/>
-      Digital Transformation<br/>
-      Product Innovation<br/>
-      Process Optimization
-    </td>
-  </tr>
-</table>
+| 💻 Software Engineering | 🚀 Technology Leadership |
+| :---: | :---: |
+| Full Stack · Enterprise · AI · APIs | Strategy · Operations · Innovation |
 
 </div>
-
-<br/>
-
-<!-- ==================== GITHUB INSIGHTS ==================== -->
-
-## GitHub Insights
-
-<p align="center">
-  <sub>A snapshot of my development journey across public and authorized private repositories.</sub>
-</p>
-
-<!-- STATS:START -->
-
-<div align="center">
-<table width="100%">
-<tr>
-<td align="center" width="33%"><h1>70</h1><b>Total Repositories</b></td>
-<td align="center" width="33%"><h1>46</h1><b>Public Repositories</b></td>
-<td align="center" width="33%"><h1>24</h1><b>Private Repositories</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><h1>1,274</h1><b>Contributions</b></td>
-<td align="center" width="33%"><h1>1,104</h1><b>Commits</b></td>
-<td align="center" width="33%"><h1>154</h1><b>Pull Requests</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><h1>38</h1><b>Stars Earned</b></td>
-<td align="center" width="33%"><h1>0</h1><b>Issues</b></td>
-<td align="center" width="33%"><h1>0</h1><b>Code Reviews</b></td>
-</tr>
-</table>
-</div>
-<p align="center"><sub>Repository totals are cumulative. Contribution metrics cover the last 365 days.<br/>Last updated: 28 Nov 2026</sub></p>
-
-<!-- STATS:END -->
-
-<br/>
-
-<!-- ==================== LANGUAGE ANALYTICS ==================== -->
-
-### Language Distribution
-
-<!-- LANGUAGES:START -->
-
-<div align="center">
-<table width="100%">
-<tr>
-<th>Language</th>
-<th>Distribution</th>
-<th>Usage</th>
-</tr>
-<tr>
-<td><b>Blade</b></td>
-<td><code>███████░░░░░░░░░░░░░</code></td>
-<td align="right">37.1%</td>
-</tr>
-<tr>
-<td><b>TypeScript</b></td>
-<td><code>█████░░░░░░░░░░░░░░░</code></td>
-<td align="right">24.6%</td>
-</tr>
-<tr>
-<td><b>PHP</b></td>
-<td><code>█████░░░░░░░░░░░░░░░</code></td>
-<td align="right">22.6%</td>
-</tr>
-<tr>
-<td><b>CSS</b></td>
-<td><code>█░░░░░░░░░░░░░░░░░░░</code></td>
-<td align="right">5.2%</td>
-</tr>
-<tr>
-<td><b>PLpgSQL</b></td>
-<td><code>█░░░░░░░░░░░░░░░░░░░</code></td>
-<td align="right">5.0%</td>
-</tr>
-<tr>
-<td><b>JavaScript</b></td>
-<td><code>█░░░░░░░░░░░░░░░░░░░</code></td>
-<td align="right">3.6%</td>
-</tr>
-<tr>
-<td><b>Other</b></td>
-<td><code>░░░░░░░░░░░░░░░░░░░░</code></td>
-<td align="right">1.9%</td>
-</tr>
-</table>
-<sub>Based on code size across accessible owned, non-fork repositories.</sub>
-</div>
-
-<!-- LANGUAGES:END -->
-
-<br/>
 
 <!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
 
 ## Contribution Activity
 
-<!-- ACTIVITY:START -->
+<div align="center">
+
+  <a href="#">
+    <img width="100%" src="./assets/contribution-stats.svg" alt="GitHub Contribution Statistics"/>
+  </a>
+
+  <sub>Last 365 days · Public + Private Contributions · Updated Daily</sub>
+
+</div>
+
+<!-- ==================== LANGUAGE DISTRIBUTION ==================== -->
+
+### Language Distribution
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center" width="33%"><h1>171</h1><b>Active Days</b></td>
-<td align="center" width="33%"><h1>22</h1><b>Current Streak</b></td>
-<td align="center" width="33%"><h1>26</h1><b>Longest Streak</b></td>
-</tr>
-</table>
+
+  <a href="#">
+    <img width="100%" src="./assets/language-stats.svg" alt="Programming Language Distribution"/>
+  </a>
+
+  <sub>Public + Private Repositories · Based on Repository Code Size</sub>
+
 </div>
-<p align="center"><sub>Activity and streaks measured over the last 365 days.</sub></p>
-
-<!-- ACTIVITY:END -->
-
-<p align="center">
-  <sub>Every contribution is a step towards something bigger.</sub>
-</p>
-
-<br/>
 
 <!-- ==================== DEVELOPER MINDSET ==================== -->
 
@@ -270,8 +154,6 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
   </a>
 
 </div>
-
-<br/>
 
 <!-- ==================== CONTACT ==================== -->
 
