@@ -154,55 +154,25 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 <!-- STATS:START -->
 
 <div align="center">
-
 <table width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <h1>—</h1>
-      <b>Total Repositories</b>
-    </td>
-    <td align="center" width="33%">
-      <h1>—</h1>
-      <b>Public Repositories</b>
-    </td>
-    <td align="center" width="33%">
-      <h1>—</h1>
-      <b>Private Repositories</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h1>—</h1>
-      <b>Contributions</b>
-    </td>
-    <td align="center">
-      <h1>—</h1>
-      <b>Commits</b>
-    </td>
-    <td align="center">
-      <h1>—</h1>
-      <b>Pull Requests</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h1>—</h1>
-      <b>Stars Earned</b>
-    </td>
-    <td align="center">
-      <h1>—</h1>
-      <b>Issues</b>
-    </td>
-    <td align="center">
-      <h1>—</h1>
-      <b>Code Reviews</b>
-    </td>
-  </tr>
+<tr>
+<td align="center" width="33%"><h1>70</h1><b>Total Repositories</b></td>
+<td align="center" width="33%"><h1>46</h1><b>Public Repositories</b></td>
+<td align="center" width="33%"><h1>24</h1><b>Private Repositories</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h1>1,274</h1><b>Contributions</b></td>
+<td align="center" width="33%"><h1>1,104</h1><b>Commits</b></td>
+<td align="center" width="33%"><h1>154</h1><b>Pull Requests</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h1>38</h1><b>Stars Earned</b></td>
+<td align="center" width="33%"><h1>0</h1><b>Issues</b></td>
+<td align="center" width="33%"><h1>0</h1><b>Code Reviews</b></td>
+</tr>
 </table>
-
-<sub>Statistics will appear after the first successful workflow run.</sub>
-
 </div>
+<p align="center"><sub>Repository totals are cumulative. Contribution metrics cover the last 365 days.<br/>Last updated: 28 Nov 2026</sub></p>
 
 <!-- STATS:END -->
 
@@ -215,9 +185,49 @@ Currently serving as the **Chief Operating Officer (COO)** at **[Riverine Infote
 <!-- LANGUAGES:START -->
 
 <div align="center">
-
-Language statistics will appear after the first successful workflow run.
-
+<table width="100%">
+<tr>
+<th>Language</th>
+<th>Distribution</th>
+<th>Usage</th>
+</tr>
+<tr>
+<td><b>Blade</b></td>
+<td><code>███████░░░░░░░░░░░░░</code></td>
+<td align="right">37.1%</td>
+</tr>
+<tr>
+<td><b>TypeScript</b></td>
+<td><code>█████░░░░░░░░░░░░░░░</code></td>
+<td align="right">24.6%</td>
+</tr>
+<tr>
+<td><b>PHP</b></td>
+<td><code>█████░░░░░░░░░░░░░░░</code></td>
+<td align="right">22.6%</td>
+</tr>
+<tr>
+<td><b>CSS</b></td>
+<td><code>█░░░░░░░░░░░░░░░░░░░</code></td>
+<td align="right">5.2%</td>
+</tr>
+<tr>
+<td><b>PLpgSQL</b></td>
+<td><code>█░░░░░░░░░░░░░░░░░░░</code></td>
+<td align="right">5.0%</td>
+</tr>
+<tr>
+<td><b>JavaScript</b></td>
+<td><code>█░░░░░░░░░░░░░░░░░░░</code></td>
+<td align="right">3.6%</td>
+</tr>
+<tr>
+<td><b>Other</b></td>
+<td><code>░░░░░░░░░░░░░░░░░░░░</code></td>
+<td align="right">1.9%</td>
+</tr>
+</table>
+<sub>Based on code size across accessible owned, non-fork repositories.</sub>
 </div>
 
 <!-- LANGUAGES:END -->
@@ -231,25 +241,15 @@ Language statistics will appear after the first successful workflow run.
 <!-- ACTIVITY:START -->
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h1>—</h1>
-      <b>Active Days</b>
-    </td>
-    <td align="center" width="33%">
-      <h1>—</h1>
-      <b>Current Streak</b>
-    </td>
-    <td align="center" width="33%">
-      <h1>—</h1>
-      <b>Longest Streak</b>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td align="center" width="33%"><h1>171</h1><b>Active Days</b></td>
+<td align="center" width="33%"><h1>22</h1><b>Current Streak</b></td>
+<td align="center" width="33%"><h1>26</h1><b>Longest Streak</b></td>
+</tr>
 </table>
-
 </div>
+<p align="center"><sub>Activity and streaks measured over the last 365 days.</sub></p>
 
 <!-- ACTIVITY:END -->
 
