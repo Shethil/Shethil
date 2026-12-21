@@ -4,12 +4,12 @@
 <defs><clipPath id="bar"><rect x="8" y="8" width="764" height="10" rx="5"/></clipPath></defs>
 <rect x="8" y="8" width="764" height="10" rx="5" fill="#30363d"/>
 <g clip-path="url(#bar)">
-<rect x="8.0000" y="8" width="267.7559" height="10" fill="#f7523f"><animate attributeName="width" from="0" to="267.7559" dur="1.5s" fill="freeze"/></rect>
-<rect x="275.7559" y="8" width="211.6405" height="10" fill="#60a5fa"><animate attributeName="width" from="0" to="211.6405" dur="1.5s" fill="freeze"/></rect>
-<rect x="487.3964" y="8" width="163.2237" height="10" fill="#a78bfa"><animate attributeName="width" from="0" to="163.2237" dur="1.5s" fill="freeze"/></rect>
-<rect x="650.6200" y="8" width="45.2342" height="10" fill="#8b5cf6"><animate attributeName="width" from="0" to="45.2342" dur="1.5s" fill="freeze"/></rect>
-<rect x="695.8542" y="8" width="36.0773" height="10" fill="#38bdf8"><animate attributeName="width" from="0" to="36.0773" dur="1.5s" fill="freeze"/></rect>
-<rect x="731.9315" y="8" width="40.0685" height="10" fill="#64748b"><animate attributeName="width" from="0" to="40.0685" dur="1.5s" fill="freeze"/></rect>
+<rect x="8.0000" y="8" width="267.7575" height="10" fill="#f7523f"><animate attributeName="width" from="0" to="267.7575" dur="1.5s" fill="freeze"/></rect>
+<rect x="275.7575" y="8" width="211.6328" height="10" fill="#60a5fa"><animate attributeName="width" from="0" to="211.6328" dur="1.5s" fill="freeze"/></rect>
+<rect x="487.3903" y="8" width="163.2341" height="10" fill="#a78bfa"><animate attributeName="width" from="0" to="163.2341" dur="1.5s" fill="freeze"/></rect>
+<rect x="650.6244" y="8" width="45.2325" height="10" fill="#8b5cf6"><animate attributeName="width" from="0" to="45.2325" dur="1.5s" fill="freeze"/></rect>
+<rect x="695.8570" y="8" width="36.0760" height="10" fill="#38bdf8"><animate attributeName="width" from="0" to="36.0760" dur="1.5s" fill="freeze"/></rect>
+<rect x="731.9329" y="8" width="40.0671" height="10" fill="#64748b"><animate attributeName="width" from="0" to="40.0671" dur="1.5s" fill="freeze"/></rect>
 </g>
 <circle cx="16" cy="39" r="4.5" fill="#f7523f"/>
 <text x="28" y="43" fill="#94a3b8" font-size="13">Blade</text>
